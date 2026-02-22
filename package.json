@@ -1,0 +1,35 @@
+{
+  "name": "daily-app-20260222-repoops",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsup",
+    "dev": "node src/index.ts",
+    "lint": "eslint .",
+    "format": "prettier -w .",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "js-yaml": "^4.1.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.3",
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^25.3.0",
+    "eslint": "^9.39.3",
+    "prettier": "^3.8.1",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.0",
+    "vitest": "^3.2.4"
+  },
+  "type": "module",
+  "bin": {
+    "repoops": "dist/index.js"
+  }
+}
